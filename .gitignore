@@ -1,0 +1,55 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/web/node_modules
+/.pnp
+/web/.pnp.*
+/web/.yarn/*
+/web/!.yarn/patches
+/web/!.yarn/plugins
+/web/!.yarn/releases
+/web/!.yarn/versions
+
+# testing
+/web/coverage
+
+# next.js
+/web/.next/
+/web/out/
+
+# production
+/web/build
+
+# misc
+.DS_Store
+/web/*.pem
+
+# debug
+/web/npm-debug.log*
+/web/yarn-debug.log*
+/web/yarn-error.log*
+/web/.pnpm-debug.log*
+# env files (can opt-in for committing if needed)
+/web/.env*
+
+# vercel
+/web/.vercel
+
+# typescript
+/web/*.tsbuildinfo
+/web/next-env.d.ts
+
+# GitHub Actions / CI/CD
+.github/SECRETS_FILLED.md
+.github/secrets-filled.md
+.github/*.env
+.github/.env*
+
+# Vercel
+.vercel
+supabase/functions/.env
+
+# Deno lockfile (version compatibility issues)
+supabase/functions/deno.lock
+supabase/functions/*/deno.lock

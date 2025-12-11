@@ -1,0 +1,89 @@
+═══════════════════════════════════════════════════════════════════════════
+Token Analysis: Session ses_4f4a831e4ffe1Nnx7fhjnpj1cC
+Model: claude-sonnet-4.5
+═══════════════════════════════════════════════════════════════════════════
+
+TOKEN BREAKDOWN BY CATEGORY
+─────────────────────────────────────────────────────────────────────────
+Estimated using tokenizer analysis of message content:
+
+Input Categories:
+  USER      █████░░░░░░░░░░░░░░░░░░░░░░░░░    16.4% (20,235)
+  TOOLS     █████████████████████████░░░░░   83.6% (103,394)
+
+  Subtotal: 123,629 estimated input tokens
+
+Output Categories:
+  ASSISTANT ██████████████████████████████    100.0% (46,459)
+
+  Subtotal: 46,459 estimated output tokens
+
+Local Total: 170,088 tokens (estimated)
+
+TOOL USAGE BREAKDOWN
+─────────────────────────────────────────────────────────────────────────
+read                 █████████████████████░░░░░░░░░    71.1% (73,535)   82x
+bash                 ████░░░░░░░░░░░░░░░░░░░░░░░░░░    13.2% (13,691)  105x
+todowrite            ███░░░░░░░░░░░░░░░░░░░░░░░░░░░    10.5% (10,806)   41x
+context_pruning      █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░      2.3% (2,364)   49x
+write                █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░      1.9% (2,015)   39x
+list                 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░        0.4% (388)    7x
+edit                 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░        0.3% (314)   76x
+todoread             ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░        0.3% (281)    1x
+
+TOP CONTRIBUTORS
+─────────────────────────────────────────────────────────────────────────
+• read                         73,535 tokens (43.2%)
+• bash                         13,691 tokens (8.0%)
+• todowrite                    10,806 tokens (6.4%)
+• User#1                       8,631 tokens (5.1%)
+• User#30                      3,939 tokens (2.3%)
+
+═══════════════════════════════════════════════════════════════════════════
+MOST RECENT API CALL
+─────────────────────────────────────────────────────────────────────────
+
+Raw telemetry from last API response:
+  Input (fresh):            988 tokens
+  Cache read:            53,026 tokens
+  Output:                   105 tokens
+  ───────────────────────────────────
+  Total:                 54,119 tokens
+
+═══════════════════════════════════════════════════════════════════════════
+SESSION TOTALS (All 509 API calls)
+─────────────────────────────────────────────────────────────────────────
+
+Total tokens processed across the entire session (for cost calculation):
+
+  Input tokens:       3,909,651 (fresh tokens across all calls)
+  Cache read:        31,965,476 (cached tokens across all calls)
+  Cache write:                0 (tokens written to cache)
+  Output tokens:        197,161 (all model responses)
+  ───────────────────────────────────
+  Session Total:     36,072,288 tokens (for billing)
+
+═══════════════════════════════════════════════════════════════════════════
+ESTIMATED SESSION COST (API Key Pricing)
+─────────────────────────────────────────────────────────────────────────
+
+You appear to be on a subscription plan (API cost is $0).
+Here's what this session would cost with direct API access:
+
+  Input tokens:       3,909,651 × $3.00/M  = $11.7290
+  Output tokens:        197,161 × $15.00/M  = $2.9574
+  Cache read:        31,965,476 × $0.30/M  = $9.5896
+─────────────────────────────────────────────────────────────────────────
+ESTIMATED TOTAL: $24.2760
+
+Note: This estimate uses standard API pricing from models.json.
+Actual API costs may vary based on provider and context size.
+
+═══════════════════════════════════════════════════════════════════════════
+SUMMARY
+─────────────────────────────────────────────────────────────────────────
+
+                          Cost        Tokens          API Calls
+  Session:           $   24.2760    36,072,288           509
+
+═══════════════════════════════════════════════════════════════════════════
